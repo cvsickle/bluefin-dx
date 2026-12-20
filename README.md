@@ -4,7 +4,7 @@
 
 ---
 
-This repository is a custom [bootc](https://github.com/bootc-dev/bootc) image built on [Bluefin-DX](https://github.com/ublue-os/bluefin).
+This repository is a custom [bootc](https://github.com/bootc-dev/bootc) image built on [Bluefin-DX](https://github.com/ublue-os/bluefin), part of Bluefin Classic.
 
 It was created using the [BlueBuild Workshop](https://workshop.blue-build.org/).
 
@@ -126,7 +126,7 @@ cosign verify --key cosign.pub ghcr.io/cvsickle/bluefin-dx
 
 - GitHub - [https://github.com/cvsickle/bluefin-dx](https://github.com/cvsickle/bluefin-dx)
 - Codeberg - [https://codeberg.org/cvsickle/bluefin-dx](https://codeberg.org/cvsickle/bluefin-dx)
-- Forgejo (Mirror) - [https://git.cvsickle.com/cvsickle/bluefin-dx](https://git.cvsickle.com/cvsickle/bluefin-dx)
+- Forgejo (Mirror) - [https://git.cvsickle.dev/cvsickle/bluefin-dx](https://git.cvsickle.dev/cvsickle/bluefin-dx)
 
 ## Other custom OS images
 
